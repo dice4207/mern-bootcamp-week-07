@@ -18,3 +18,9 @@ Use Thunder Client or Postman with http://localhost:5000/api/tasks.
 | Read a deleted record via PATCH | Repeat PATCH with a valid status | 404 |
 
 Set Content-Type to application/json for requests with bodies. Replace :id with the created task ID.
+
+## Automated grading
+
+Start a local MongoDB instance and run `npm test`. Set `TEST_MONGO_URI` if it listens somewhere other than `127.0.0.1:27017`. The test uses and removes a randomly named test database. GitHub Actions supplies a local MongoDB service.
+
+Open a pull request targeting `main` and complete the submission checklist. The Autograde Submission check runs when you open or update the pull request.
